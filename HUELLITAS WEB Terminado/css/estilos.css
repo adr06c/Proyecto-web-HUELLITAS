@@ -266,22 +266,9 @@ p {
     margin-bottom: 30px;
 }
 
-.contenedor {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 25px;
-
-    width: 100%;
-    max-width: 1200px;
-    margin: auto;
-}
-
 .producto {
-    flex: 1;
-    min-width: 260px;
-    max-width: 350px;
-
+    width: 100%;
+    height: 100%;
     padding: 20px;
 
     background-color: var(--blanco);
@@ -652,6 +639,7 @@ footer p {
 .tarjeta-video {
     width: 100%;
     max-width: 300px;
+    margin: 0 auto;
     background-color: var(--blanco);
     border-radius: var(--radio);
     box-shadow: var(--sombra);
@@ -693,9 +681,6 @@ footer p {
         padding: 60px 20px;
     }
 
-    .producto {
-        max-width: 45%;
-    }
 }
 
 
@@ -723,9 +708,8 @@ footer p {
         padding: 50px 20px;
     }
 
-    .producto {
-        max-width: 100%;
-        min-width: 100%;
+    #galeria, #accion {
+        padding: 50px 20px;
     }
 }
 
@@ -821,4 +805,74 @@ footer p {
     }
 }
 
+/* =========================================================
+   3.4 CARRUSEL (Bootstrap Carousel) - SECCIÓN GALERÍA
+   ========================================================= */
 
+#galeria {
+    padding: 70px 30px;
+    background-color: var(--crema);
+    text-align: center;
+}
+
+#galeria h2 {
+    color: var(--principal);
+    margin-bottom: 15px;
+}
+
+#galeria .intro-galeria {
+    margin-bottom: 30px;
+}
+
+#carruselHuellitas {
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+    overflow: hidden;
+    background-color: var(--blanco);
+}
+
+#carruselHuellitas .carousel-item img {
+    height: 450px;
+    object-fit: cover;
+}
+
+#carruselHuellitas .carousel-caption {
+    background-color: rgba(40, 25, 15, 0.65);
+    border-radius: var(--radio);
+    padding: 12px 20px;
+    left: 15%;
+    right: 15%;
+    bottom: 40px;
+}
+
+#carruselHuellitas .carousel-caption h3 {
+    color: var(--blanco);
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+#carruselHuellitas .carousel-caption p {
+    color: var(--blanco);
+    margin: 0;
+}
+
+#carruselHuellitas .carousel-indicators [data-bs-target] {
+    background-color: var(--secundario);
+}
+
+
+/* =========================================================
+   3.5 DISEÑO RESPONSIVO CON BOOTSTRAP (container, row, col)
+   ========================================================= */
+
+@media (max-width: 991.98px) {
+    #carruselHuellitas .carousel-item img {
+        height: 350px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    #carruselHuellitas .carousel-item img {
+        height: 240px;
+    }
+}
